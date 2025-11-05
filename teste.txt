@@ -1,0 +1,7 @@
+ola estou aqui!
+
+git status   demonstra o estado do projeto (ficheiros ou alterações a addicionar)
+git add .     adiciona os ficheiros todos 
+git comit -m comenta todos os ficheiros adicionados ou modificados 
+
+git push ||origin|| .  é a origem do repositório 
